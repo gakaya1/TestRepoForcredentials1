@@ -1,1 +1,1 @@
-Test this out test file for git credentils
+Test this out test file for git credentials 2nd method
